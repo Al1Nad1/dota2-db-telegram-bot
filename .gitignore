@@ -1,0 +1,7 @@
+.env
+run_local.sh
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
